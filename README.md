@@ -1,45 +1,12 @@
-<!-- Animated Neon Banner & Typing Header -->
-<p align="center">
-  <img src="./banner.svg" alt="Aditya Sharma Neon Banner" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=24&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Always+coding+clean+systems;Always+learning+%26+shipping;Always+debugging+to+perfection" alt="Typing Animation" />
-</p>
-
-<p align="center">
-  <a href="https://your-portfolio-link.example.com">
-    <img src="https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logoColor=white" alt="Portfolio" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/sharmadussani-dev">
-    <img src="https://img.shields.io/badge/PROFILE-sharmadussani--dev-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  <a href="https://github.com/sharmadussani-dev?tab=followers">
-    <img src="https://img.shields.io/github/followers/sharmadussani-dev?label=FOLLOWERS&style=for-the-badge&color=10B981&logo=github&logoColor=white" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/sharmadussani-dev">
-    <img src="https://komarev.com/ghpvc/?username=sharmadussani-dev&style=for-the-badge&color=0284C7&label=PROFILE%20VIEWS" alt="Profile Views" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./divider.svg" alt="Cyber Divider" width="100%" />
-</p>
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![ReScript](https://img.shields.io/badge/rescript-%2314162c?style=for-the-badge&logo=rescript&logoColor=e34c4c) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Alibaba Cloud](https://img.shields.io/badge/AlibabaCloud-%23FF6701.svg?style=for-the-badge&logo=alibabacloud&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Gatsby](https://img.shields.io/badge/Gatsby-%23663399.svg?style=for-the-badge&logo=gatsby&logoColor=white) ![Grav](https://img.shields.io/badge/grav-%23FFFFFF.svg?style=for-the-badge&logo=grav&logoColor=221E1F) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=sharmadussani-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=sharmadussani-dev&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sharmadussani-dev&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=sharmadussani-dev&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## ⚡ whoami
-
-```ts
-const sharmadussaniDev = {
-  name:     "Aditya Sharma",
-  handle:   "sharmadussani-dev",
-  role:     "C++ & Software Developer",
-  location: "India",
-  currently:"building in public",
-  stack:    ["C", "C++", "Java", "JavaScript", "Python", "Cloud & DevOps"],
-  mantra:   "Write clean logic, debug thoroughly, and ship reliable code 🚀",
-};
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
